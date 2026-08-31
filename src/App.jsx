@@ -1,5 +1,6 @@
 import "./App.css";
 import Autocomplete from "./Components/AutoComplete";
+import useFetchdata from "./hooks/useFetchdata";
 
 function App() {
   // const staticData = [
@@ -16,16 +17,7 @@ function App() {
   //   "plum",
   // ];
 
-  const fetchSuggestions = async (query) => {
-    const response = await fetch(
-      `https://dummyjson.com/recipes/search?q=${query}`
-    );
-    if (!response.ok) {
-      throw new Error("Network response was not ok");
-    }
-    const result = await response.json();
-    return result.recipes;
-  };
+ const {fetchSuggestions} = useFetchdata();
 
   return (
     <div>

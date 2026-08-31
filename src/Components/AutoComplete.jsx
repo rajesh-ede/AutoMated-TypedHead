@@ -89,10 +89,10 @@ const Autocomplete = ({
           {error && <div className="error">{error}</div>}
           {loading && <div className="loading">{customloading}</div>}
           <SuggestionsList
-  dataKey={dataKey}
-  highlight={inputValue}
-  suggestions={suggestions}
-  onSuggestionClick={handleSuggestionClick}
+                dataKey={dataKey}
+                highlight={inputValue}
+                suggestions={suggestions}
+                onSuggestionClick={handleSuggestionClick}
 />
 
         </ul>
